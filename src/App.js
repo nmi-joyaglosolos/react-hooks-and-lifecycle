@@ -113,7 +113,7 @@ function UserProvider({ children }) {
 // Step 3: Consume Context
 function UserProfile() {
   const { user } = React.useContext(UserContext);
-  return <p>UserProfile: Hello {user.name}! Role: {user.name}</p>;
+  return <p>UserProfile: Hello {user.name}! Role: {user.role}</p>;
 }
   
 function UserSettings() {
